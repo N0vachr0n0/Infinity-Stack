@@ -5,7 +5,7 @@
 - [Développement & DevOps](#-développement--devops)
 - [Cloud & Infrastructure](#%EF%B8%8F-cloud--infrastructure)
 - [Intelligence Artificielle & Automation](#-intelligence-artificielle--automation)
-- [Outils & Utilitaires](#-outils--utilitaires)
+- [Outils & Utilitaires](#%EF%B8%8F-outils--utilitaires)
 - [Formation & Certification](#-formation--certification)
 - [Portfolios & Inspiration](#-portfolios--inspiration)
 - [Médias & Contenu](#-médias--contenu)
