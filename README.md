@@ -1,15 +1,15 @@
 # 🏴‍☠️ Caverne de Z3t5u - Ressources Tech & Cybersécurité
 
 ## 📚 Table des matières
-- [Cybersécurité](#cybersécurité)
-- [Développement & DevOps](#développement--devops)
-- [Cloud & Infrastructure](#cloud--infrastructure)
-- [Intelligence Artificielle & Automation](#intelligence-artificielle--automation)
-- [Outils & Utilitaires](#outils--utilitaires)
-- [Formation & Certification](#formation--certification)
-- [Portfolios & Inspiration](#portfolios--inspiration)
-- [Médias & Contenu](#médias--contenu)
-- [Ressources Diverses](#ressources-diverses)
+- [Cybersécurité](#-cybersécurité)
+- [Développement & DevOps](#-développement--devops)
+- [Cloud & Infrastructure](#-cloud--infrastructure)
+- [Intelligence Artificielle & Automation](#-intelligence-artificielle--automation)
+- [Outils & Utilitaires](#-outils--utilitaires)
+- [Formation & Certification](#-formation--certification)
+- [Portfolios & Inspiration](#-portfolios--inspiration)
+- [Médias & Contenu](#-médias--contenu)
+- [Ressources Diverses](#-ressources-diverses)
 
 ---
 
