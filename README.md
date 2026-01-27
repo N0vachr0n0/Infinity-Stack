@@ -3,7 +3,7 @@
 ## 📚 Table des matières
 - [Cybersécurité](#-cybersécurité)
 - [Développement & DevOps](#-développement--devops)
-- [Cloud & Infrastructure](#-cloud--infrastructure)
+- [Cloud & Infrastructure](#%EF%B8%8F-cloud--infrastructure)
 - [Intelligence Artificielle & Automation](#-intelligence-artificielle--automation)
 - [Outils & Utilitaires](#-outils--utilitaires)
 - [Formation & Certification](#-formation--certification)
