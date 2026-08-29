@@ -207,6 +207,7 @@
 ### 🤖 Agents & Automation GPT
 - [Awesome GPT Agents](https://github.com/fr0gger/Awesome-GPT-Agents) - Collection d'agents GPT
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Web crawling avec IA
+- [Agent QA](https://github.com/vostride/agent-qa) - Tests web et mobile en langage naturel depuis le CLI, avec mémoire d'exécution pour s'adapter aux changements d'interface (source disponible sous FSL-1.1-ALv2)
 
 ---
 
